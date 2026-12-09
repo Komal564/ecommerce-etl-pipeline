@@ -1,0 +1,30 @@
+2026-12-06 12:31:52 - Pipeline started
+2026-12-06 12:31:52 - Extract done. Rows: 9994
+2026-12-06 12:31:52 - Transform done. Rows removed: 0
+2026-12-06 12:31:52 - Clean CSV saved for Tableau
+2026-12-06 12:31:54 - Load done. Rows in MySQL: 9994
+2026-12-06 12:31:54 - Pipeline finished OK
+2026-12-06 12:57:50 - Pipeline started
+2026-12-06 12:57:50 - Extract done. Rows: 9994
+2026-12-06 12:57:50 - Transform done. Rows removed: 0
+2026-12-06 12:57:50 - Clean CSV saved for Tableau
+2026-12-06 12:57:52 - Load done. Rows in MySQL: 9994
+2026-12-06 12:57:52 - Pipeline finished OK
+2026-12-06 18:07:52 - Pipeline started
+2026-12-06 18:07:52 - Extract done. Rows: 9994
+2026-12-06 18:07:52 - Transform done. Rows removed: 0
+2026-12-06 18:07:52 - Clean CSV saved for Tableau
+2026-12-06 18:07:56 - Load done. Rows in MySQL: 9994
+2026-12-06 18:07:56 - Pipeline finished OK
+2026-12-06 22:29:38 - Pipeline started
+2026-12-06 22:29:38 - Extract done. Rows: 9994
+2026-12-06 22:29:38 - Transform done. Rows removed: 0
+2026-12-06 22:29:38 - Clean CSV saved for Tableau
+2026-12-06 22:29:40 - Load done. Rows in MySQL: 9994
+2026-12-06 22:29:40 - Pipeline finished OK
+2026-12-06 22:29:42 - Pipeline started
+2026-12-06 22:29:42 - Extract done. Rows: 9994
+2026-12-06 22:29:42 - Transform done. Rows removed: 0
+2026-12-06 22:29:42 - Clean CSV saved for Tableau
+2026-12-06 22:29:44 - Load done. Rows in MySQL: 9994
+2026-12-06 22:29:44 - Pipeline finished OK
