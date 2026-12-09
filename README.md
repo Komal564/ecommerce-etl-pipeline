@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # E-Commerce Sales Data Analysis Pipeline
 
 A small ETL project for the Data Engineering CA.
@@ -79,3 +80,6 @@ Kaggle lists the licence as "Other (specified in description)".
 - Tableau Public has no MySQL connector, so the dashboard reads the clean CSV.
 - The dataset has no order status and no currency (dollars assumed).
 - One table only; no incremental loading.
+=======
+# ecommerce-etl-pipeline
+>>>>>>> 8602c1fcff4db1c9d515cac50e83751ce7ed30f4
